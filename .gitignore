@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and system outputs
+*.log
+*.err
+
+# Keep only final best weights, metrics and summaries in results
+results/*
+!results/q_best.npy
+!results/dqn_basic_best.pt
+!results/dqn_double_best.pt
+!results/sac_best.pt
+!results/history4.npz
+!results/summary4.txt
+!results/hist_*.npz
